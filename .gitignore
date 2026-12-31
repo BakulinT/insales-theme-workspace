@@ -1,0 +1,28 @@
+# Зависимости
+node_modules/
+
+package-lock.json
+
+# Секреты и локальные переменные окружения
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Реестр тем магазина
+/config/themes.json
+
+# Темы
+themes/*
+!themes/.gitkeep
+
+# Логи и системный мусор
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Кэш сборщика
+.esbuild-cache/
+.cache/

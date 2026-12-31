@@ -1,0 +1,10 @@
+# Репозиторий исходников темы.
+# Отслеживаются только исходники (src/). Файлы самой темы InSales игнорируются.
+/config/
+/media/
+/snippets/
+/templates/
+/widget_types/
+/assets/
+/backup/
+/files/

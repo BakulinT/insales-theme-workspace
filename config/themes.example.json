@@ -1,0 +1,55 @@
+{
+	"themes": {
+		"theme-example": {
+			"name": "Theme example #1.0",
+			"path": "themes/theme-default",
+			"insales-id": "00000",
+			"build": {
+				"enabled": false,
+				"minify": false,
+				"sourcemap": false
+			}
+		},
+
+		"theme-1": {
+			"name": "Theme #1.0",
+			"path": "themes/theme-1",
+			"insales-id": "11111",
+			"build": {
+				"enabled": true,
+				"minify": true,
+				"sourcemap": false,
+				"upload": {
+					"enabled": true,
+					"delayEvery": 5,
+					"delayMs": 600
+				},
+				"optimize": {
+					"css": {
+						"enabled": true,
+						"options": {
+							"level": 2
+						}
+					},
+					"js": {
+						"enabled": true,
+						"options": {
+							"compress": true,
+							"mangle": true
+						}
+					}
+				},
+				"js": {
+					"srcDir": "js",
+					"out": "media",
+					"format": "iife",
+					"target": "es2018"
+				},
+				"scss": {
+					"srcDir": "scss",
+					"out": "media"
+				}
+			}
+		}
+	}
+}

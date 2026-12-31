@@ -1,0 +1,30 @@
+{
+  "name": "insales-theme-workspace",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Инфраструктура для управления и разработки нескольких тем InSales одного магазина",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "uploader": "node scripts/cli.mjs",
+    "themes": "node scripts/cli.mjs themes",
+    "download": "node scripts/cli.mjs download",
+    "upload": "node scripts/cli.mjs upload",
+    "watch": "node scripts/cli.mjs watch",
+    "build": "node scripts/cli.mjs build",
+    "dev": "node scripts/cli.mjs dev",
+    "minify": "node scripts/cli.mjs minify",
+    "backup": "node scripts/cli.mjs backup"
+  },
+  "dependencies": {
+    "autoprefixer": "^10.4.20",
+    "clean-css": "^5.3.3",
+    "esbuild": "^0.25.0",
+    "postcss": "^8.4.49",
+    "sass": "^1.83.0",
+    "terser": "^5.51.4"
+  },
+  "license": "MIT"
+}
